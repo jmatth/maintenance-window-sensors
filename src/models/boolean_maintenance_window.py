@@ -66,10 +66,12 @@ class BooleanMaintenanceWindow(Sensor, EasyResource):
         timeout: Optional[float] = None,
         **kwargs
     ) -> Mapping[str, ValueTypes]:
-        raise NotImplementedError()
+        if command["cmd"] == "toggle":
+            self.updates_enabled = not self.updates_enabled
+        else:
+            raise NotImplementedError()
 
     async def get_geometries(
         self, *, extra: Optional[Dict[str, Any]] = None, timeout: Optional[float] = None
     ) -> Sequence[Geometry]:
         raise NotImplementedError()
-
