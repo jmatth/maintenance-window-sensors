@@ -2,7 +2,7 @@
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "michaellee1019:maintenance-window-sensors",
   "visibility": "public",
-  "url": "",
+  "url": "https://github.com/michaellee1019/maintenance-window-sensors",
   "description": "Sensors for controlling maintenance windows to gate when updates are applied to a machine. Includes boolean toggle and time-range-based models.",
   "applications": null,
   "markdown_link": "README.md",
