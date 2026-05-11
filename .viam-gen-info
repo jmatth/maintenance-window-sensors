@@ -1,0 +1,13 @@
+{
+  "module_name": "maintenance-window-sensors",
+  "visibility": "public",
+  "namespace": "michaellee1019",
+  "language": "python",
+  "resource_type": "component",
+  "resource_subtype": "sensor",
+  "model_name": "boolean-maintenance-window",
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2026-02-24T14:37:34.325494Z",
+  "module_readme_link": "README.md"
+}
